@@ -116,3 +116,12 @@ All request bodies are JSON. FastAPI returns HTTP 422 for invalid request payloa
 
 The Razorpay verification endpoint accepts `razorpay_order_id`, `razorpay_payment_id`, and `razorpay_signature` as query parameters.
 
+
+
+### Merchant Dashboard
+<img width="1867" height="922" alt="image" src="https://github.com/user-attachments/assets/c8ac8929-e1c2-4ca0-b2ae-a0038a89ca8c" />
+
+<img width="1892" height="925" alt="image" src="https://github.com/user-attachments/assets/68bf111b-784f-45f7-905f-04e69f13395d" />
+
+
+
